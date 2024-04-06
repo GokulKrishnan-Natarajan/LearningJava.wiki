@@ -1,0 +1,28 @@
+Welcome to the LearningJava wiki!
+
+
+
+
+Day 1 - March 10,2024
+* Introduction
+
+Day 2 - March 16, 2024
+
+Day 3 - March 17, 2024
+
+Day 4 - March 23, 2024
+
+Day 5 - March 24, 2024
+
+Day 6 - March 30, 2024
+
+Day 7 - March 31, 2024
+* Method Overloading
+
+Day 6 - April 5, 2024
+* Encapsulation
+* Getters/Setters
+* this keyword
+* Constructors
+
+Day 7 - April 6, 2024
