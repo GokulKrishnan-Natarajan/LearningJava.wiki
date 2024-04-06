@@ -1,8 +1,3 @@
-Welcome to the LearningJava wiki!
-
-
-
-
 Day 1 - March 10,2024
 * Introduction
 
