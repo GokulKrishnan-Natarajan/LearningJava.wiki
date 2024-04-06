@@ -1,6 +1,6 @@
-git config ==> This command sets the author name and email address respectively to be used with your commits.
+((*((*git config - This command sets the author name and email address respectively to be used with your commits.*))*))
 git config –global user.name “[name]”  
-git config –global user.email “[email address]”  
+git config –global user.email “[email address]” 
 
 git init ==> This command is used to start a new repository.
 git init [repository name]
