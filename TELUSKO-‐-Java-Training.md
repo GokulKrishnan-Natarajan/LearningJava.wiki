@@ -21,7 +21,7 @@ Day 7 - March 31, 2024
 
 Day 6 - April 5, 2024
 * Encapsulation
-* Getters/Setters
+* Getters/Setters ==> @Data 
 * this keyword
 * Constructors
 
