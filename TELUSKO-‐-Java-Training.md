@@ -23,4 +23,4 @@ Day 6 - April 5, 2024
 Day 7 - April 6, 2024
 * super();
 * this();
-* static variable/initialization block
+* static - static variables/static initialization block
