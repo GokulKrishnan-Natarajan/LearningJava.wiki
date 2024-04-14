@@ -24,3 +24,10 @@ Day 7 - April 6, 2024
 * super();
 * this();
 * static - static variables/static initialization block
+
+Day 8 - April 12, 2024
+* static
+* Inheritance
+
+Day 9 - April 13, 2024
+* Inheritance
