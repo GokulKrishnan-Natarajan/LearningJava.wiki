@@ -41,7 +41,7 @@ Day 10 - April 19, 2024
 
 Day 11 - April 20, 2024
 * Interface
-* Anonymous inter class
+* Anonymous innner class
 
 Day 12 - April 26, 2024
 * Lamda expressions ==> @FunctionalInterface
@@ -49,3 +49,9 @@ Day 12 - April 26, 2024
 
 Day 13 - April 27, 2024
 * Arrays
+
+Day 14 - May 4, 2024
+* Arrays, Strings
+
+Day 15 - May 5, 2024
+* Strings, Exception Handling
